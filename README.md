@@ -85,13 +85,11 @@ Replace `PID` with the actual process ID.
 
 ## Clean generated executables
 
-```bash
+```bash 
 make clean
 ```
 
-## Example workflow
 
-The programs are intentionally small and can be built and tested alongside ordinary tasks, such as writing a shopping list that includes a banana.
 
 ## License
 
